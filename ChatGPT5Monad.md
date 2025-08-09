@@ -1,9 +1,9 @@
-**User (Luciano):**  
+#**User (Luciano):**  
 how does it work? you triage the question around alternative models?
 
 
 
-**ChatGPT-5.0:** *(2025-08-09 21:29)*
+#**ChatGPT-5.0:** *(2025-08-09 21:29)*
 Pretty much — but it’s less about “triaging between alternative models” in the sense of picking from multiple external AIs, and more about **using one large, unified model (GPT-5) that can adapt its reasoning style depending on your request**.
 
 Here’s how it works at a high level:
